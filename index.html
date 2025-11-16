@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker App</title>
+    <link rel="stylesheet" href="css/stayle.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bookmarker</h1>
+        <p>Bookmark your favorite sites 📖</p>
+
+        <form id="bookmarkForm">
+            <div class="input-group">
+                <label for="siteName">Site Name:</label>
+                <input type="text" id="siteName" placeholder="Bookmark Name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="siteURL">Website URL:</label>
+                <input type="url" id="siteURL" placeholder=" https://example.com" required>
+                <small id="urlError" class="error-message"></small>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+
+        <div id="bookmarksResults">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Index</th>
+                        <th>Website Name</th>
+                        <th>Visit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="bookmarksList">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
